@@ -1,7 +1,7 @@
 {
   "brave-origin": {
-    "version": "1.101.66",
-    "url": "https://brave-browser-apt-release.s3.brave.com/pool/main/b/brave-origin/brave-origin_1.101.66_amd64.deb",
-    "hash": "sha256-JE19oO6OFMytJQv15T9JiWZnaJz5rSSbG/08T77mk7A="
+    "version": "1.101.67",
+    "url": "https://brave-browser-apt-release.s3.brave.com/pool/main/b/brave-origin/brave-origin_1.101.67_amd64.deb",
+    "hash": "sha256-e0qMVE1DN3XjDljZJ/Melk57CYtguMrQ8ehPI0puhIY="
   }
 }
